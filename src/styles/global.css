@@ -1,0 +1,64 @@
+:root {
+  --color-bg: #f4f2ef;
+  --color-bg-subtle: rgba(12, 74, 63, 0.06);
+  --color-surface: #ffffff;
+  --color-text: #14221f;
+  --color-muted: #5c6d6a;
+  --color-border: #e2ded8;
+  --color-accent: #0c6b5a;
+  --color-accent-soft: rgba(12, 107, 90, 0.12);
+  --color-accent-border: rgba(12, 107, 90, 0.28);
+  --color-danger: #b42318;
+  --color-danger-border: rgba(180, 35, 24, 0.35);
+  --color-warn-bg: #fff8e6;
+  --color-warn-text: #6b4e00;
+  --color-warn-border: #f0d99a;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  margin: 0;
+  font-family:
+    "DM Sans",
+    system-ui,
+    -apple-system,
+    Segoe UI,
+    Roboto,
+    sans-serif;
+  line-height: 1.5;
+}
+
+button,
+input {
+  font-family: inherit;
+}
+
+.error-fallback {
+  max-width: 480px;
+  margin: 3rem auto;
+  padding: 2rem 1.5rem;
+  text-align: center;
+}
+
+.error-fallback-title {
+  margin: 0 0 0.5rem;
+  font-size: 1.35rem;
+}
+
+.error-fallback-text {
+  margin: 0;
+  color: var(--color-muted);
+}
+
+code {
+  font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+}

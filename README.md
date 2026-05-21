@@ -1,5 +1,20 @@
 # nesto Front-End Coding Challenge
 
+## Microsite in this repository
+
+This workspace includes a Vite + React implementation of the challenge.
+
+**Requirements:** Node.js 20+ (or current LTS) and npm.
+
+1. Copy `.env.example` to `.env` and set `VITE_NESTO_CANDIDAT` to your full name (sent as `X-Nesto-Candidat` on every API request).
+2. Install dependencies: `npm install`
+3. Start the dev server: `npm run dev` — then open the URL Vite prints (usually http://localhost:5173).
+4. Production build: `npm run build` — output in `dist/`. Preview locally with `npm run preview`.
+
+**Behavior:** Home lists the best variable and fixed products (lowest `bestRate` per type, including ties). Choosing a product creates an application and opens the contact form. “My applications” lists only applications with all contact fields filled; you can open one and update it. Saving or updating shows a short on-screen confirmation. Styling is plain CSS (no Tailwind or Material UI).
+
+---
+
 It's mortgage season! Your challenge is to build a microsite that empowers clients to get the lowest rate on first try!
 
 ## Functional requirements

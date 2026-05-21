@@ -1,0 +1,107 @@
+.contact-page {
+  display: flex;
+  flex-direction: column;
+  gap: 1.75rem;
+  max-width: 960px;
+}
+
+.contact-panel {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(220px, 300px);
+  gap: 1.5rem;
+  align-items: start;
+}
+
+.contact-form-wrap {
+  min-width: 0;
+}
+
+.contact-product {
+  min-width: 0;
+  position: sticky;
+  top: 4.5rem;
+}
+
+.contact-product-missing {
+  margin: 0;
+  padding: 1rem;
+  border-radius: 12px;
+  border: 1px dashed var(--color-border);
+  font-size: 0.9rem;
+  color: var(--color-muted);
+  text-align: center;
+}
+
+.contact-header {
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+}
+
+.contact-title {
+  margin: 0;
+  font-size: clamp(1.5rem, 3vw, 1.85rem);
+}
+
+.contact-lead {
+  margin: 0;
+  color: var(--color-muted);
+  font-size: 0.95rem;
+}
+
+.mono {
+  font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+  font-size: 0.82em;
+  word-break: break-all;
+}
+
+.contact-meta {
+  margin: 0;
+  font-size: 0.88rem;
+  color: var(--color-muted);
+}
+
+.contact-link {
+  color: var(--color-accent);
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.contact-link:hover {
+  text-decoration: underline;
+}
+
+.contact-page-loading,
+.contact-page-error {
+  margin: 0;
+}
+
+.contact-page-error {
+  color: var(--color-danger);
+  padding: 0.85rem 1rem;
+  border-radius: 10px;
+  background: #fff5f5;
+  border: 1px solid var(--color-danger-border);
+}
+
+.contact-back {
+  display: inline-block;
+  margin-top: 1rem;
+  font-weight: 600;
+  color: var(--color-accent);
+  text-decoration: none;
+}
+
+.contact-back:hover {
+  text-decoration: underline;
+}
+
+@media (max-width: 768px) {
+  .contact-panel {
+    grid-template-columns: 1fr;
+  }
+
+  .contact-product {
+    position: static;
+  }
+}
